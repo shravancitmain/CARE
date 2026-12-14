@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/pages/addproductpage.tsx","./src/pages/dashboardpage.tsx","./src/pages/myshelfpage.tsx","./src/pages/productdetailspage.tsx","./src/services/healthapi.ts","./src/types/care.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/integrations/supabaseclient.ts","./src/pages/addproductpage.tsx","./src/pages/dashboardpage.tsx","./src/pages/myshelfpage.tsx","./src/pages/productdetailspage.tsx","./src/services/healthapi.ts","./src/types/care.ts"],"version":"5.9.3"}
