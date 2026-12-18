@@ -21,3 +21,11 @@ npm-debug.log*
 Thumbs.db
 .vscode/
 .idea/
+
+# Generated TypeScript build information
+*.tsbuildinfo
+
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo

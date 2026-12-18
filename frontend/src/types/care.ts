@@ -13,7 +13,13 @@ export const CARE_CATEGORIES: CareCategory[] = [
   'Personal hygiene',
 ];
 
-export type ScreenId = 'dashboard' | 'add-product' | 'my-shelf' | 'product-details';
+export type ScreenId =
+  | 'dashboard'
+  | 'add-product'
+  | 'my-shelf'
+  | 'product-details'
+  | 'ingredient-references'
+  | 'dataset-imports';
 
 export interface BackendHealth {
   status: 'ok';

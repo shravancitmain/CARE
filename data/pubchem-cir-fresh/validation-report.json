@@ -1,0 +1,258 @@
+{
+  "generatedAtUtc": "2026-12-17T14:14:08.961Z",
+  "sourceName": "Cosmetic Ingredient Review (CIR)",
+  "snapshotConsistency": "not_established_no_snapshot_guarantee",
+  "secondPassPerformed": false,
+  "categories": {
+    "cosmetics": {
+      "heading": "Cosmetics",
+      "status": "retrieval_complete",
+      "retrievalComplete": true,
+      "expectedPages": 7,
+      "pagesRetrieved": 7,
+      "annotationsPerPage": [
+        {
+          "page": 1,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2444595,
+          "sha256": "e5f92f1f7cf45b876470f2b631b0c4e0e2f54904766775b7bce9dbdd7145ef6d",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 2,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2457911,
+          "sha256": "ca74d8b999ff9d579e0c792da7f36b6f4ef1bb265453560386bbe44b6a000318",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 3,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2470186,
+          "sha256": "d16ef85c90d0b68c9d0d85c731ed29412140fa9165b61c8a75ca008408c838dc",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 4,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2431193,
+          "sha256": "50ebf87f380f12fd0a2d1bed7337a63b33f481575d7c003e994fc226c9b172d2",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 5,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2383758,
+          "sha256": "e816ca4a65c62cd5aa44b939591ec1de54c1e0ef99eef155b54b3eb38d0fdaab",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 6,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2497215,
+          "sha256": "8d747e2817983f6421ec13174652aee868ce786d9ba9a97c7eac407e741ed2e5",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 7,
+          "annotationCount": 324,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 733167,
+          "sha256": "4d8a388d20796f8570de4a4862ec8e3d00c6ee57de1b27d856a3243fbbfd40ee",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 324
+          }
+        }
+      ],
+      "totalAnnotations": 6324,
+      "uniqueANIDCount": 6324,
+      "duplicateANIDCount": 0,
+      "duplicateExtraObservationCount": 0,
+      "duplicateANIDs": [],
+      "nonCIRAnnotationCount": 0,
+      "allANIDsValid": true,
+      "metadataConsistent": true,
+      "hashVerificationPassed": true,
+      "rawDatasetBytes": 15418025,
+      "error": null
+    },
+    "uses": {
+      "heading": "Uses",
+      "status": "retrieval_complete",
+      "retrievalComplete": true,
+      "expectedPages": 7,
+      "pagesRetrieved": 7,
+      "annotationsPerPage": [
+        {
+          "page": 1,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2576694,
+          "sha256": "fd4beef3fd07010e69bc40f0b6a3303a98d3247b86dc63e61a76ed46e93bb9a4",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 2,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2589203,
+          "sha256": "403a382577fd03fe09391d1cd71cd1f624b88e58ad805a5621834c8afcd399c2",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 3,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2602795,
+          "sha256": "f46efeb49591b5156b9bc090698f2d55d79436273bc3c75a8590878e5a9d2dab",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 4,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2567388,
+          "sha256": "90df8f645fec36b89aec7dd16f4621cf950d26cc5a727ff8cf8b5fda27a6ce04",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 5,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2514845,
+          "sha256": "0f58de794fdbbafe84e0d76f3ad625471775acefcb603be107620ae8be7f5478",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 6,
+          "annotationCount": 1000,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 2627536,
+          "sha256": "48217a85ef72dd0443da7393c959e4d9a10fe65385d31effd85b03bcc0e4eda4",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 1000
+          }
+        },
+        {
+          "page": 7,
+          "annotationCount": 324,
+          "totalPages": 7,
+          "httpStatus": 200,
+          "contentType": "application/json; charset=utf-8",
+          "responseBytes": 776417,
+          "sha256": "8339b80c3c66daa66b9b7b76a9b02fd6db10acaac48fe2b916945d68ccd11ef3",
+          "sha256Verified": true,
+          "sourceNameCounts": {
+            "Cosmetic Ingredient Review (CIR)": 324
+          }
+        }
+      ],
+      "totalAnnotations": 6324,
+      "uniqueANIDCount": 6324,
+      "duplicateANIDCount": 0,
+      "duplicateExtraObservationCount": 0,
+      "duplicateANIDs": [],
+      "nonCIRAnnotationCount": 0,
+      "allANIDsValid": true,
+      "metadataConsistent": true,
+      "hashVerificationPassed": true,
+      "rawDatasetBytes": 16254878,
+      "error": null
+    }
+  },
+  "crossHeading": {
+    "pairingRule": "exact ANID only; no name or text matching",
+    "sharedANIDCount": 6324,
+    "cosmeticsOnlyANIDCount": 0,
+    "usesOnlyANIDCount": 0
+  },
+  "requestIssues": [
+    {
+      "category": "Uses",
+      "page": 2,
+      "attempt": 1,
+      "requestUrl": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/annotations/heading/Uses/JSON?heading_type=Compound&page=2&source=Cosmetic%20Ingredient%20Review%20(CIR)",
+      "httpStatus": 404,
+      "contentType": "text/html",
+      "retryAfter": null,
+      "safeErrorExcerpt": "<!DOCTYPE html> <html lang=\"en\">   <head>     <meta charset=\"UTF-8\">     <meta name=\"robots\" content=\"noindex,nofollow,noarchive\">     <title>404: Not Found</title>     <script type=\"text/javascript\">       window.ncbi_startTime = new Date ()            </script>     <script type=\"application/ld+json\">       {           \"@context\": \"https://schema.org\",           \"@type\": \"Organization\",           \"name\": \"PubChem\",           \"url\": \"https://pubchem.ncbi.nlm.nih.gov\",           \"logo\": \"https://",
+      "resolution": {
+        "sameExactUrlRetried": true,
+        "conservativeWaitMs": 30000,
+        "resolvedByAttempt": 2,
+        "resolvedAtUtc": "2026-12-17T14:12:59.565Z"
+      }
+    }
+  ],
+  "validationLimitations": [
+    "Retrieval completeness is not proof of a frozen or permanent PubChem snapshot.",
+    "The source query parameter was experimentally observed and is not documented in the inspected PUG View guide."
+  ]
+}
